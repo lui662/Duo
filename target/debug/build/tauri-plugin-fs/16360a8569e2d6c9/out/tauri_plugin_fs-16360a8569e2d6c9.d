@@ -1,0 +1,11 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tauri-plugin-fs/16360a8569e2d6c9/out/tauri_plugin_fs-16360a8569e2d6c9.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/commands.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/config.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/desktop.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/error.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/file_path.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/scope.rs
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tauri-plugin-fs/16360a8569e2d6c9/out/libtauri_plugin_fs-16360a8569e2d6c9.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/commands.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/config.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/desktop.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/error.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/file_path.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/scope.rs
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/commands.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/config.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/desktop.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/error.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/file_path.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-fs-2.8.0/src/scope.rs:

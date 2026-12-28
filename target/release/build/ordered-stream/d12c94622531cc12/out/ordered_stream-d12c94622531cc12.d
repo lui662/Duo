@@ -1,0 +1,11 @@
+/home/luiz/Documentos/GitHub/Duo/target/release/build/ordered-stream/d12c94622531cc12/out/ordered_stream-d12c94622531cc12.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md
+
+/home/luiz/Documentos/GitHub/Duo/target/release/build/ordered-stream/d12c94622531cc12/out/libordered_stream-d12c94622531cc12.rlib: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md
+
+/home/luiz/Documentos/GitHub/Duo/target/release/build/ordered-stream/d12c94622531cc12/out/libordered_stream-d12c94622531cc12.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/adapters.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/join.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/multi.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ordered-stream-0.2.1/src/../README.md:

@@ -1,0 +1,12 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tracing/1bebdba4624fda10/out/tracing-1bebdba4624fda10.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/macros.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/dispatcher.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/field.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/instrument.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/level_filters.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/span.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/subscriber.rs
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tracing/1bebdba4624fda10/out/libtracing-1bebdba4624fda10.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/macros.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/dispatcher.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/field.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/instrument.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/level_filters.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/span.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/subscriber.rs
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/macros.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/dispatcher.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/field.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/instrument.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/level_filters.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/span.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/subscriber.rs:

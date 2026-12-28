@@ -1,0 +1,11 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/async-task/3c507445147bff74/out/async_task-3c507445147bff74.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/header.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/raw.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/runnable.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/state.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/task.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/utils.rs
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/async-task/3c507445147bff74/out/libasync_task-3c507445147bff74.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/header.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/raw.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/runnable.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/state.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/task.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/utils.rs
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/header.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/raw.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/runnable.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/state.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/task.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/async-task-4.8.0/src/utils.rs:

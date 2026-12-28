@@ -60,6 +60,18 @@ npm run tauri dev
 npm run tauri build
 ```
 
+### Instalação nativa no CachyOS/Arch Linux
+
+Com Node.js, npm e Rust/Cargo instalados, execute na raiz do repositório:
+
+```bash
+makepkg -si
+```
+
+O pacote usa o WebKitGTK e os plugins GStreamer do sistema, incluindo os necessários
+para áudio (`gst-plugins-base-libs` e `gst-plugins-good`). Não é necessário desativar
+o sandbox do WebKit. Para remover o aplicativo, execute `sudo pacman -R duo-whatsapp`.
+
 ## Funcionalidades Implementadas
 
 ### Backend (Rust)

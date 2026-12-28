@@ -164,7 +164,7 @@ impl WebViewManager {
             tauri::WebviewUrl::External("https://web.whatsapp.com".parse().unwrap()),
         )
         .data_directory(PathBuf::from(profile_dir))
-        .user_agent("Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0")
+        .user_agent("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36")
         .disable_drag_drop_handler()
         .initialization_script(&init_script)
         .on_download(move |_webview, event| {
@@ -228,44 +228,51 @@ impl WebViewManager {
     }
     pub fn switch_webview(&mut self, account_id: &str) -> Result<(), String> {
         let target_label = format!("wa-{}", account_id);
+        if !self.webviews.contains_key(&target_label) {
+            return Err(format!("Webview for account {} not found", account_id));
+        }
+
         let bounds = self.last_bounds.clone();
+        let target = self
+            .webviews
+            .get(&target_label)
+            .ok_or_else(|| format!("Webview for account {} not found", account_id))?;
+        target
+            .set_bounds(Rect {
+                position: Position::Logical(LogicalPosition::new(bounds.x, bounds.y)),
+                size: Size::Logical(LogicalSize::new(bounds.width, bounds.height)),
+            })
+            .map_err(|e| e.to_string())?;
+
         for (label, webview) in self.webviews.iter() {
-            if label == &target_label {
-                let _ = webview.set_bounds(Rect {
-                    position: Position::Logical(LogicalPosition::new(bounds.x, bounds.y)),
-                    size: Size::Logical(LogicalSize::new(bounds.width, bounds.height)),
-                });
-                webview.show().map_err(|e| e.to_string())?;
-                let _ = webview.set_focus();
-            } else {
-                let _ = webview.set_bounds(Rect {
-                    position: Position::Logical(LogicalPosition::new(-10000.0, -10000.0)),
-                    size: Size::Logical(LogicalSize::new(1.0, 1.0)),
-                });
-                let _ = webview.hide();
+            if label != &target_label {
+                webview.hide().map_err(|e| e.to_string())?;
             }
         }
+
+        target.show().map_err(|e| e.to_string())?;
+        target.set_focus().map_err(|e| e.to_string())?;
         Ok(())
     }
 
     pub fn set_active_webview_visibility(&mut self, account_id: &str, visible: bool) -> Result<(), String> {
         let label = format!("wa-{}", account_id);
         let b = self.last_bounds.clone();
-        if let Some(webview) = self.webviews.get(&label) {
-            if visible {
-                let _ = webview.set_bounds(Rect {
+        let webview = self
+            .webviews
+            .get(&label)
+            .ok_or_else(|| format!("Webview for account {} not found", account_id))?;
+        if visible {
+            webview
+                .set_bounds(Rect {
                     position: Position::Logical(LogicalPosition::new(b.x, b.y)),
                     size: Size::Logical(LogicalSize::new(b.width, b.height)),
-                });
-                webview.show().map_err(|e| e.to_string())?;
-                let _ = webview.set_focus();
-            } else {
-                let _ = webview.set_bounds(Rect {
-                    position: Position::Logical(LogicalPosition::new(-10000.0, -10000.0)),
-                    size: Size::Logical(LogicalSize::new(1.0, 1.0)),
-                });
-                let _ = webview.hide();
-            }
+                })
+                .map_err(|e| e.to_string())?;
+            webview.show().map_err(|e| e.to_string())?;
+            webview.set_focus().map_err(|e| e.to_string())?;
+        } else {
+            webview.hide().map_err(|e| e.to_string())?;
         }
         Ok(())
     }

@@ -1,0 +1,10 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/markup5ever/216bfe991173c8da/out/markup5ever-216bfe991173c8da.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/interface/mod.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/interface/tree_builder.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/serialize.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/util/buffer_queue.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/util/smallcharset.rs
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/markup5ever/216bfe991173c8da/out/libmarkup5ever-216bfe991173c8da.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/interface/mod.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/interface/tree_builder.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/serialize.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/util/buffer_queue.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/util/smallcharset.rs
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/interface/mod.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/interface/tree_builder.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/serialize.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/util/buffer_queue.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/markup5ever-0.40.0/util/smallcharset.rs:

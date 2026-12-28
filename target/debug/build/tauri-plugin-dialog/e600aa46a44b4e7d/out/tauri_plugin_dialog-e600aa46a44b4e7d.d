@@ -1,0 +1,10 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tauri-plugin-dialog/e600aa46a44b4e7d/out/tauri_plugin_dialog-e600aa46a44b4e7d.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/desktop.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/commands.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/error.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/models.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/init-iife.js
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tauri-plugin-dialog/e600aa46a44b4e7d/out/libtauri_plugin_dialog-e600aa46a44b4e7d.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/desktop.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/commands.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/error.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/models.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/init-iife.js
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/desktop.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/commands.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/error.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/models.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-plugin-dialog-2.9.0/src/init-iife.js:

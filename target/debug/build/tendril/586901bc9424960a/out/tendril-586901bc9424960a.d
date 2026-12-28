@@ -1,0 +1,12 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tendril/586901bc9424960a/out/tendril-586901bc9424960a.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/fmt.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/stream.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/buf32.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/tendril.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/utf8_decode.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/util.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/futf.rs
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tendril/586901bc9424960a/out/libtendril-586901bc9424960a.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/fmt.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/stream.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/buf32.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/tendril.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/utf8_decode.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/util.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/futf.rs
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/fmt.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/stream.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/buf32.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/tendril.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/utf8_decode.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/util.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tendril-0.5.1/src/futf.rs:

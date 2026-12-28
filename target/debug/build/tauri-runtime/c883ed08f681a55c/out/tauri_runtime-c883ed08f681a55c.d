@@ -1,0 +1,10 @@
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tauri-runtime/c883ed08f681a55c/out/tauri_runtime-c883ed08f681a55c.d: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/dpi.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/monitor.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/webview.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/webview_permissions.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/window.rs
+
+/home/luiz/Documentos/GitHub/Duo/target/debug/build/tauri-runtime/c883ed08f681a55c/out/libtauri_runtime-c883ed08f681a55c.rmeta: /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/lib.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/dpi.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/monitor.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/webview.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/webview_permissions.rs /home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/window.rs
+
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/lib.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/dpi.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/monitor.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/webview.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/webview_permissions.rs:
+/home/luiz/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tauri-runtime-2.13.1/src/window.rs:
